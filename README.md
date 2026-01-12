@@ -6,7 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Yannngn&label=Profile%20views&color=0e75b6&style=flat" alt="Yannngn" /> </p>
 
-I'm a **Medicine Undergraduate** and **Back-End Developer** from Brazil, passionate about bridging the gap between healthcare and technology. My mission is to leverage AI to build secure, intuitive, and impactful solutions for medical professionals worldwide. 🩺💻
+I'm an **MD** and **Back-End Developer** from Brazil, passionate about bridging the gap between healthcare and technology. My mission is to leverage AI to build secure, intuitive, and impactful solutions for medical professionals worldwide. 🩺💻
 
 My AI/ML toolkit is powered by Python, featuring **PyTorch**, **Lightning**, and **Ultralytics**. I have hands-on experience with Hugging Face's **Transformers** & **Diffusers** and computer vision workflows using **Roboflow** and **V7Labs**.
 
